@@ -1,0 +1,94 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Laura Ferrero": {
+      "orcid": "0000-0003-2256-757X"
+    },
+    "Paula Soriano Segura": {},
+    "Jacobo Navarro": {},
+    "Oscar Jones": {},
+    "Mario Ortiz": {
+      "orcid": "0000-0002-4269-1554"
+    },
+    "Eduardo Iáñez": {
+      "orcid": "0000-0001-8057-5952"
+    },
+    "José M. Azorín": {
+      "orcid": "0000-0001-5548-9657"
+    },
+    "Jose Contreras-Vidal": {
+      "orcid": "0000-0002-6499-1208"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.24083994.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1186/s12984-024-01342-9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001646",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001646",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Brain-machine interface based on deep learning to control asynchronously a lower-limb robotic exoskeleton: a case-of-study",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.52 GB (329 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG and EOG recordings from five participants performing lower-limb motor imagery to control a robotic exoskeleton through a deep-learning brain-machine interface. The dataset includes open-loop calibration sessions and closed-loop asynchronous control sessions, totaling about 7.1 hours of 32-channel data at 500 Hz. Events encode task phases, corridor boundaries, and control commands. This is a BIDS conversion of the deposited figshare data.",
+  "methods_description": "32-channel recordings (28 EEG and 4 EOG: HR, HL, VU, VD) were acquired at 500 Hz. Open-loop sessions used predefined exoskeleton timing, and closed-loop sessions used asynchronous participant-driven control. The source integer samples were converted losslessly to float32 BrainVision format, with no filtering, resampling, rereferencing, or artifact correction. Physical units are not documented in the source.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "EOG"
+    },
+    {
+      "term": "brain-machine interface"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "lower-limb exoskeleton"
+    },
+    {
+      "term": "deep learning"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "85b87c22b6734f6de9f58a8aea2f93b78ed4e3c542143db1827ba81d20f37704"
+}
