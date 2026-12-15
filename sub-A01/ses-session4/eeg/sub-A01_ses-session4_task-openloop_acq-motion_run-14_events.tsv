@@ -1,0 +1,9 @@
+onset	duration	trial_type	value	source
+0.0	0.5	notdocumented	0	task
+0.5	15.0	unconstrained	400	task
+15.5	4.0	idlecue	401	task
+19.5	7.0	idle	402	task
+26.5	4.0	motorimagerycue	403	task
+30.5	14.0	motorimagery	404	task
+44.5	4.0	idlecue	401	task
+48.5	7.0	idle	402	task

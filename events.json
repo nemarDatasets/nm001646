@@ -1,0 +1,24 @@
+{
+  "trial_type": {
+    "Description": "Source task/corridor/command label",
+    "Levels": {
+      "unconstrained": "Code 400: no specified mental task",
+      "idlecue": "Code 401: acoustic cue initiating the 4-second idle onset period",
+      "idle": "Code 402: continuing idle state",
+      "motorimagerycue": "Code 403: acoustic cue initiating the 4-second kinesthetic motor imagery onset period",
+      "motorimagery": "Code 404: continuing kinesthetic motor imagery",
+      "unmarked": "Corridor code 0; no red/yellow line label",
+      "redline": "Corridor code 1, red stop-area boundary",
+      "yellowline": "Corridor code 2, yellow walk-area boundary",
+      "walking": "Command code 1: walking command",
+      "stop": "Command code 0: stop command",
+      "notdocumented": "Meaning not documented upstream"
+    }
+  },
+  "value": {
+    "Description": "Unchanged source vector code"
+  },
+  "source": {
+    "Description": "Source vector: task, corridor, or command"
+  }
+}

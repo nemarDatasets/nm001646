@@ -1,0 +1,15 @@
+{
+  "TaskName": "closeloop",
+  "TaskDescription": "Kinesthetic motor imagery and idle-state exoskeleton control; asynchronous closed-loop control",
+  "SamplingFrequency": 500,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "EEGReference": "Ear-lobe reference as described upstream",
+  "EEGGround": "Ear-lobe ground as described upstream",
+  "EEGChannelCount": 28,
+  "EOGChannelCount": 4,
+  "RecordingDuration": 264.5,
+  "RecordingType": "continuous",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "BrainAmpDC with actiCAP and WiFi MOVE"
+}

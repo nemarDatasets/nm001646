@@ -1,0 +1,36 @@
+{
+  "Name": "Brain-machine interface based on deep learning to control asynchronously a lower-limb robotic exoskeleton: a case-of-study",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Laura Ferrero",
+    "Paula Soriano Segura",
+    "Jacobo Navarro",
+    "Oscar Jones",
+    "Mario Ortiz",
+    "Eduardo I\u00e1\u00f1ez",
+    "Jos\u00e9 M. Azor\u00edn",
+    "Jose Contreras-Vidal"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.24083994.v1",
+      "URL": "https://figshare.com/articles/dataset/Brain-machine_interface_based_on_deep_learning_to_control_asynchronously_a_lower-limb_robotic_exoskeleton_a_case-of-study/24083994/1",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "All the procedures were approved by the Institutional Review Board of the University of Houston, TX (USA), with study ID: STUDY00003848."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1186/s12984-024-01342-9"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "pybv",
+      "Description": "Lossless numeric conversion of source integer EEG samples to float32 BrainVision with undocumented physical units marked n/a; task, corridor and command vectors converted to events."
+    }
+  ]
+}

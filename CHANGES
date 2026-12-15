@@ -1,0 +1,2 @@
+1.0.0 2026-12-15
+  - Converted all 328 recordings from https://doi.org/10.6084/m9.figshare.24083994.v1; preserved numeric values with n/a physical units and extracted source-vector events.
