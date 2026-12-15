@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Brain-machine interface based on deep learning to control asynchronously a lower-limb robotic exoskeleton: a case-of-study",
-  "description": "EEG and EOG recordings from five participants performing lower-limb motor imagery tasks to control a robotic exoskeleton through a deep-learning brain-machine interface. The dataset includes open-loop calibration sessions with predefined exoskeleton timing and closed-loop sessions with asynchronous participant-driven control. Recordings are 32-channel (28 EEG, 4 EOG) at 500 Hz, with task, corridor-boundary and control-command events.",
-  "methods_description": "32-channel EEG/EOG recorded at 500 Hz during open-loop (calibration) and closed-loop (asynchronous control) exoskeleton sessions, with motion and static acquisitions. Source MATLAB integer arrays were converted losslessly to BrainVision float32 format without filtering, resampling, rereferencing or artifact correction. Events were derived from task, corridor and command vectors.",
+  "description": "EEG and EOG recordings from five participants performing motor imagery to control a lower-limb robotic exoskeleton, in open-loop (calibration with predefined exoskeleton timing) and closed-loop (asynchronous, participant-driven) conditions. The dataset contains 32-channel recordings at 500 Hz (28 EEG and 4 EOG channels) totaling about 7.1 hours, with task, corridor-boundary and control-command events. It supports development of deep-learning brain-machine interfaces for asynchronous exoskeleton control.",
+  "methods_description": "32-channel recordings (28 EEG, 4 EOG: HR, HL, VU, VD) were acquired at 500 Hz during open-loop and closed-loop exoskeleton control sessions with motion and static conditions. Source integer MATLAB samples were converted losslessly to float32 BrainVision format with no filtering, resampling, rereferencing or artifact correction. Physical units are not calibrated in the source.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,23 +31,26 @@
       "term": "EEG"
     },
     {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "Exoskeleton Device",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000067190"
+      "term": "motor imagery"
     },
     {
-      "term": "motor imagery"
+      "term": "lower-limb exoskeleton"
     },
     {
       "term": "deep learning"
     },
     {
-      "term": "lower-limb exoskeleton"
+      "term": "asynchronous control"
     }
   ],
   "related_identifiers": [
@@ -87,7 +90,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "cea85c6e57ba9fae7bb459a709cafe04eb803a5383ab62dbe65dfea5cf70c7f5"
+  "source_hash": "65457f4c65178891f1e7d3bd36e509b7077ea4a85bc1dacb6206c79d711d8af9"
 }
