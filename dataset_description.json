@@ -10,8 +10,8 @@
     "Jacobo Navarro",
     "Oscar Jones",
     "Mario Ortiz",
-    "Eduardo I\u00e1\u00f1ez",
-    "Jos\u00e9 M. Azor\u00edn",
+    "Eduardo Iáñez",
+    "José M. Azorín",
     "Jose Contreras-Vidal"
   ],
   "SourceDatasets": [
@@ -32,5 +32,6 @@
       "Name": "pybv",
       "Description": "Lossless numeric conversion of source integer EEG samples to float32 BrainVision with undocumented physical units marked n/a; task, corridor and command vectors converted to events."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001646"
 }
